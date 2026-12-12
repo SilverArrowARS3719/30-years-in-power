@@ -1,0 +1,100 @@
+@import 'tailwindcss';
+
+/* Three clear depths (page < card < control), solid text colours, one accent each:
+   gold = action and headings, crimson = selected, green/red = good/bad.
+   src/lib/contrast.test.ts holds the pairs to WCAG AA. */
+@theme {
+  --color-ink: #070916;
+  --color-panel: #1a2152;
+  --color-raised: #2a3474;
+  --color-line: #56639f;
+  --color-gold: #ffd066;
+  --color-ivory: #fdfaf2;
+  --color-muted: #cbd3f2;
+  --color-royal: #b01e4c;
+  --font-sans: var(--font-sans-ui), system-ui, sans-serif;
+  --font-display: var(--font-display-ui), Georgia, serif;
+}
+
+html, body { min-height: 100%; }
+html { font-size: 17px; }
+body {
+  background: radial-gradient(1000px 520px at 50% -18%, rgb(150 26 66 / 0.45), transparent 70%) fixed var(--color-ink);
+  color: var(--color-ivory);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+}
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; }
+.card h2, .card h3 { color: #ffe09a; letter-spacing: 0.01em; }
+
+@utility card {
+  /* a gold-framed state document, clearly lifted off the page */
+  background: var(--color-panel);
+  border: 1px solid rgb(255 208 102 / 0.65);
+  border-radius: 0.6rem;
+  box-shadow: inset 0 0 0 3px var(--color-panel), inset 0 0 0 4px rgb(255 208 102 / 0.22), 0 18px 40px rgb(0 0 0 / 0.55);
+}
+@utility btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+  border-radius: 999px; padding: 0.7rem 1.4rem; font-weight: 800; cursor: pointer;
+  background: linear-gradient(180deg, #ffe08c, #f0b52e); color: #1c1302;
+  box-shadow: 0 4px 0 #8f6510, 0 10px 20px rgb(0 0 0 / 0.35);
+  transition: transform 0.08s, box-shadow 0.08s, filter 0.15s;
+  &:hover:not(:disabled) { filter: brightness(1.07); }
+  &:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 1px 0 #8f6510; }
+  &:disabled { background: #343c6e; color: var(--color-muted); box-shadow: none; cursor: not-allowed; }
+  &:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+}
+@utility btn-ghost {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem;
+  border-radius: 999px; padding: 0.45rem 1rem; font-weight: 700; cursor: pointer;
+  border: 2px solid var(--color-gold); background: rgb(7 9 22 / 0.55); color: var(--color-ivory);
+  transition: background 0.15s, transform 0.08s;
+  &:hover:not(:disabled) { background: var(--color-raised); }
+  &:active:not(:disabled) { transform: scale(0.97); }
+  &:disabled { opacity: 0.55; cursor: not-allowed; }
+  &:focus-visible { outline: 3px solid var(--color-gold); outline-offset: 2px; }
+}
+@utility chip {
+  border-radius: 0.45rem; padding: 0.55rem 0.8rem; font-size: 0.9rem; font-weight: 700; cursor: pointer;
+  border: 1px solid var(--color-line); background: var(--color-raised); color: var(--color-ivory);
+  transition: border-color 0.12s, background 0.12s, transform 0.08s;
+  &:hover:not(:disabled) { border-color: var(--color-gold); }
+  &:active { transform: scale(0.96); }
+  &[aria-pressed='true'] { border-color: var(--color-gold); background: var(--color-royal); box-shadow: 0 0 0 1px var(--color-gold), 0 4px 14px rgb(176 30 76 / 0.5); }
+  &[aria-pressed='true'] span { color: #fff; }
+  &:focus-visible { outline: 3px solid var(--color-gold); outline-offset: 2px; }
+}
+@utility field {
+  width: 100%; border-radius: 0.8rem; border: 2px solid var(--color-line); background: var(--color-ink); color: var(--color-ivory); padding: 0.7rem 0.9rem;
+  &::placeholder { color: #9aa6d6; }
+  &:focus { outline: none; border-color: var(--color-gold); }
+}
+
+@keyframes wag { 0%, 100% { transform: rotate(-9deg); } 50% { transform: rotate(11deg); } }
+.pet-tail { animation: wag 0.7s ease-in-out infinite; }
+@keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+.cheering > * { animation: bob 0.5s ease-in-out infinite; }
+@keyframes pulse-danger { 50% { box-shadow: 0 0 0 6px rgb(239 68 68 / 0.35); } }
+.danger { animation: pulse-danger 1s infinite; }
+@keyframes fall { to { transform: translateY(110vh) rotate(720deg); } }
+@keyframes rain { to { transform: translateY(110vh); } }
+
+/* the president at the desk: breathes, looks around, blinks, yawns, rubs their chin */
+.av-idle .av-body { animation: breathe 4s ease-in-out infinite; }
+.av-idle .av-head { transform-origin: 200px 230px; transform-box: view-box; animation: look 17s ease-in-out infinite; }
+.av-blink { opacity: 0; animation: blink 17s linear infinite; }
+.av-yawn { opacity: 0; transform-origin: 200px 190px; animation: yawn 17s ease-in-out infinite; }
+.av-raise { opacity: 0; animation: raise 17s ease-in-out infinite; }
+.av-idle .av-rest { animation: rest 17s ease-in-out infinite; }
+@keyframes breathe { 50% { transform: translateY(-3px); } }
+@keyframes look { 0%, 12% { transform: none; } 18%, 26% { transform: rotate(-6deg) translateX(-4px); } 32%, 36% { transform: none; } 42%, 52% { transform: rotate(-9deg) translateY(-5px); } 58%, 62% { transform: none; } 68%, 84% { transform: rotate(6deg); } 90%, 100% { transform: none; } }
+@keyframes blink { 0%, 7%, 8.4%, 29%, 30.4%, 41%, 53%, 93%, 94.4%, 100% { opacity: 0; } 7.6%, 29.6%, 42%, 52%, 93.6% { opacity: 1; } }
+@keyframes yawn { 0%, 40% { opacity: 0; transform: scale(0.2); } 43%, 51% { opacity: 1; transform: scale(1); } 54%, 100% { opacity: 0; transform: scale(0.2); } }
+@keyframes raise { 0%, 42% { opacity: 0; transform: translateY(70px); } 45%, 51% { opacity: 1; transform: none; } 55%, 67% { opacity: 0; transform: translateY(70px); } 70% { opacity: 1; transform: none; } 73%, 79% { transform: translateY(5px); } 76%, 82% { opacity: 1; transform: none; } 86%, 100% { opacity: 0; transform: translateY(70px); } }
+@keyframes rest { 0%, 43%, 54%, 68%, 85%, 100% { opacity: 1; } 45%, 52%, 70%, 83% { opacity: 0; } }
+@keyframes drift { from { transform: translateX(-60px); } to { transform: translateX(230px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}

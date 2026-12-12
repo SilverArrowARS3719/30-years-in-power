@@ -1,0 +1,57 @@
+## 4
+P;Night School;Adults who never finished school want another chance.;Free evening school;t-6 e+3 m+4 s+3;Charge full fees;t+2 m-2 s-1;Not a priority;m-3 s-2
+P;Customs Modernisation;Cargo sits for days at the port.;Scan and pre-clear online;t-6 e+5 s+3;Hire more inspectors;t-5 e+2 s+1;Wave everything through;e+3 b-5 s-3
+C;Gas Supply Cut;{rival} turns off the pipeline.;Switch to backup suppliers;t-10 b+3 r-4 s+4;Apologise to {rival};r+14 m-6 s-3;Ration power;e-4 m-5 s-1
+P;Street Lighting;Dark lanes worry night workers.;Solar lamps everywhere;t-7 m+4 b+2 s+2;Lamps on main roads;t-3 m+1 s+1;Carry a torch;m-4 s-2
+P;Honorary Degree;{superpower} offers you one.;Accept and speak about trade;p+6 e+1 s+2;Accept and speak about yourself;p+2 m-2 s-1;Send {pet} instead;m+3 p-4 s-2
+C;Contaminated Fuel;Buses are breaking down across the city.;Recall the fuel and compensate;t-7 m+2 b+1 s+4;Fix buses only;t-4 s-1;Blame the drivers;m-7 s-5
+## 5
+P;Land Title Reform;Many families cannot prove they own their homes.;Free title registry;t-6 b+4 m+5 s+4;Charge for titles;t+6 m-3;Leave it messy;b-4 s-3
+P;Overseas Workers;Many citizens now work abroad.;Consular help and remittance support;t-5 e+3 m+3 s+2;Tax their earnings;t+8 m-5 s-2;Forget them;m-4 s-3
+C;Fireworks Accident;A festival show misfired into a crowd.;Care for victims and tighten rules;t-6 m+2 s+4;Ban all festivals;m-7 b-2 s-3;Say nobody important was hurt;m-12 s-8
+P;Cycling City;Planners want safe bike lanes.;Build a full network;t-8 m+4 e+1 s+3;Paint lines on roads;t-2 s+0;Cars only;m-2 s-1
+P;Law School;Lawyers are scarce and expensive.;Fund legal aid clinics;t-5 b+3 m+4 s+3;A private law school;e+2 s+1;Fewer lawyers, fewer problems;b-3 m-3 s-2
+C;Ship Aground;A tourist ship hit the reef.;Rescue all and restore the reef;t-7 m+3 e-1 s+4;Rescue and bill the owners;t+2 m+1 s+2;Sell tickets to see it;t+5 m-6 p-4 s-4
+## 6
+P;Public Broadcaster;Should the state channel be independent?;Give it an independent board;b+4 m+3 s+4;Keep control, lightly;s+0;Turn it into your fan channel;m-7 b-3 p-4 s-5
+P;Water Pricing;Cheap water is being wasted.;Tiered pricing that protects the poor;t+6 b+3 m-1 s+3;Raise all prices;t+12 m-6 s-1;Keep it nearly free;b-4 m+2 s-1
+C;Forged Degree;Your health minister’s degree is fake.;Dismiss them at once;b+1 m+3 s+4;Order a slow review;m-3 s-2;Forge a better one;m-9 b-5 s-9
+P;Retail Hours;Shopkeepers want to open on holidays.;Allow it with holiday pay;e+4 m+1 s+3;Ban holiday trade;e-3 m+2 s-1;Force everyone to open;e+5 m-7 s-3
+P;Sea Farms;Fish stocks are falling.;Fund clean sea farming;t-8 e+4 b+3 s+3;Catch quotas;e-2 b+2 s+2;Fish harder;e+3 b-5 n-6 s-4
+C;Prison Riot;Crowded cells have boiled over.;Negotiate and reform;t-7 b+3 s+4;Restore order only;b+1 s+0;Lock down for a year;b-4 m-3 p-4 s-4
+P;Election Finance Law;Who may fund parties?;Caps and full disclosure;b+4 m+4 s+4;Disclosure only;m+1 s+1;Unlimited secret money;t+8 b-5 m-6 s-7
+P;Road Safety;Too many crashes.;Better crossings and drink-drive checks;t-6 m+4 s+3;Bigger fines;t+5 m-3 s+0;Roads are for the brave;m-6 s-4
+C;Cyber Hoax;A message says the dam has burst.;Sirens off, facts on every channel;b+3 m+2 s+4;Wait it out;b-4 m-3 s-3;Cut the internet;e-5 b-4 m-7 s-5
+## 7
+P;Port of Call;A navy from {ally} asks to dock.;Welcome them;a+12 d+2 s+2;Charge docking fees;t+7 a-4 s+0;Turn them away;a-14 s-3
+P;Patent Office;Inventors are being copied.;A fast, fair patent office;t-5 e+5 p+4 s+3;Strict patents for big firms;e+2 p+6 m-2;Copying is free education;e+2 p-12 s-4
+C;Crane Collapse;A tower crane fell on a worksite.;Halt, inspect and compensate;t-7 e-1 m+3 s+4;Fine the builder;t+3 s+0;Keep building;e+2 m-8 s-5
+P;Food Labels;Shoppers cannot tell what is in a tin.;Clear nutrition labels;m+2 e-1 s+2;Voluntary labels;s+0;Ban imports without your photo;m-5 p-8 s-6
+P;Rural Clinics Online;Villagers travel hours for a check-up.;Telemedicine kiosks;t-6 m+5 e+2 s+3;One travelling doctor;t-3 m+2 s+1;Move to the city;m-6 s-3
+C;Oil Price Surge;War elsewhere has doubled oil prices.;Targeted relief and save energy;t-9 b+3 s+4;Blanket subsidy;t-20 m+4 s-1;Ignore it;m-7 e-5 s-4
+P;Veterans Care;Older guards need support.;Pensions and clinics;t-7 m+3 d+3 s+3;A medal each;t-1 m+1;Nothing;m-4 d-3 s-3
+P;Zoo Request;Children want a national zoo.;A conservation park;t-9 m+6 e+2 s+2;Rent animals from {neighbor};t-5 m+3 n+4;{pet} is enough animals;m+1 s+0
+C;Embassy Protest;Citizens of {rival} protest outside their embassy here.;Protect both protest and envoys;b+4 p+3 r+4 s+4;Disperse everyone;m-4 b-1 s-1;Join the protest;r-20 m+4 s-3
+## 8
+P;Public Banking;A postal savings bank?;Launch it;t-10 b+4 m+4 s+3;Regulate private fees instead;m+2 e+1 s+2;Banks know best;m-4 s-2
+P;Lighthouse Upgrade;Ships complain about our old beacons.;Modern navigation aids;t-6 e+4 p+2 s+2;Charge for the light;t+4 r-3 a-3 s-1;Ships have phones;e-3 s-2
+C;Arson Spree;Several shops burned in one week.;Night patrols and investigators;t-6 b+4 s+4;Curfew for all;b+1 e-3 m-6 s-2;Blame the opposition without proof;m-6 b-5 s-7
+P;Library of Things;Lend tools and gear to families.;Fund it;t-3 m+4 s+2;Let charities try;s+0;People should buy their own;m-3 s-1
+P;Holiday Calendar;Workers want one more day off.;Add one;m+5 e-2 s+2;Swap an old one;m+1 s+1;Remove one instead;e+3 m-8 s-4
+C;Bond Downgrade;A rating agency doubts our debts.;Publish a repayment plan;b+4 p+4 m-2 s+5;Attack the agency;p-6 m+1 s-3;Borrow more quickly;t+20 b-6 s-4
+P;Girls in Engineering;Few women train as engineers.;Scholarships and mentors;t-4 e+4 m+3 s+3;An awareness week;m+1 s+1;Leave it alone;e-1 s-1
+P;Noise Law;Construction keeps {capital} awake.;Quiet hours;m+5 e-1 s+2;Earplug handouts;t-1 m-2 s-1;Build louder, build faster;e+3 m-6 s-2
+C;Refinery Offer Scam;A man claiming huge investment wants a fee first.;Check him and refuse;b+2 s+3;Pay a small fee to see;t-8 s-2;Pay it all and hold a ceremony;t-28 m-6 s-8
+## 9
+P;Promise Audit;Which past promise is still unfinished?;Finish it before asking for votes;t-10 m+6 b+2 s+4;Explain the delay;m+0 s+1;Delete it from the website;m-6 b-3 s-5
+P;Commuter Ferry;Coastal villages want a daily boat.;Run it;t-6 m+4 e+2 s+2;Weekend service;t-2 m+1;They can swim;m-7 s-3
+C;Rally Stage Collapse;A campaign stage fell at your event.;Stop the rally and help;m+4 s+4;Carry on speaking;m-6 s-4;Blame rivals for sabotage;b-4 m-4 s-5
+P;Honest Advertising;Parties are printing wild claims.;Truth rules for all parties;b+4 m+3 s+3;Rules for rivals only;b-5 m-5 s-6;No rules;b-2 s-1
+P;Seniors’ Vote;Older voters find polling hard.;Home voting and free rides;t-5 m+5 b+2 s+3;More polling places;t-3 m+2 s+2;Make them queue;m-6 s-4
+C;Water Main Burst;Half of {capital} is dry a week before polls.;Emergency tankers and repair crews;t-9 m+3 s+4;Promise repairs after the vote;m-9 s-4;Blame the old government (it was you);m-7 b-2 s-5
+P;Youth Sports;Kids want weekend leagues.;Fund coaches and pitches;t-5 m+4 b+2 s+2;Sponsors’ leagues;e+1 m+1;Homework instead;m-3 s-1
+P;Legacy Project;Name something after yourself?;Name it after the builders;m+5 b+2 s+4;Let citizens vote on a name;m+4 s+2;President {pet} Boulevard;m+2 s-2
+C;Exit Rumour;Foreign press says you will flee if you lose.;Pledge a peaceful transfer;b+6 m+3 p+6 s+5;Refuse to comment;b-3 s-2;Say you will never leave;b-9 m-8 p-10 s-9
+P;Volunteer Corps;Citizens want to help in emergencies.;Train and equip them;t-6 b+5 m+3 s+3;A sign-up sheet;s+0;Leave it to the army;d+1 m-2 s-1
+P;Credit Rating Bragging;Our finances finally look good.;Cut a tax for low earners;t-8 m+5 e+2 s+3;Build a reserve;t+10 b+3 s+3;Throw a gala;t-12 m-4 s-4
+C;Cat Stuck;A cat is stuck on the parliament roof on live TV.;Climb up yourself;m+6 s+2;Send the fire crew;m+2 b+1 s+2;Debate it in parliament first;m-4 s-2

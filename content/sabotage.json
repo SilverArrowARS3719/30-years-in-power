@@ -1,0 +1,398 @@
+[
+ {
+  "title": "Whisper Campaign",
+  "text": "Gossip is free. President {president} is very gossip-able.",
+  "options": [
+   {
+    "risk": "Safe",
+    "label": "Start a rumour circle in the cafés of {capital}",
+    "damage": 5,
+    "bonus": 4,
+    "catch": 0.08,
+    "win": "Your café circle has the whole city asking questions.",
+    "caught": "Regulars notice you never buy coffee, only trouble."
+   },
+   {
+    "risk": "Bold",
+    "label": "Leak a memo you wrote yourself",
+    "damage": 10,
+    "bonus": 7,
+    "catch": 0.3,
+    "win": "The fake memo leads the evening news.",
+    "caught": "Spelling mistakes expose the memo as yours."
+   },
+   {
+    "risk": "Reckless",
+    "label": "Launch a viral hashtag with bot accounts",
+    "damage": 18,
+    "bonus": 12,
+    "catch": 0.55,
+    "win": "#NotMyPresident trends for a week.",
+    "caught": "The bots are traced to your flat."
+   }
+  ]
+ },
+ {
+  "title": "Warehouse Fire",
+  "text": "An old government warehouse is a scandal waiting to happen.",
+  "options": [
+   {
+    "risk": "Safe",
+    "label": "Organise a fire-safety protest outside it",
+    "damage": 5,
+    "bonus": 4,
+    "catch": 0.08,
+    "win": "The protest makes {president} look careless.",
+    "caught": "Police move you on for blocking the road."
+   },
+   {
+    "risk": "Bold",
+    "label": "Tip journalists about other unsafe depots",
+    "damage": 10,
+    "bonus": 7,
+    "catch": 0.3,
+    "win": "An exposé embarrasses the government.",
+    "caught": "Your source turns out to be a cousin of the minister."
+   },
+   {
+    "risk": "Reckless",
+    "label": "Set the empty warehouse alight and blame negligence",
+    "damage": 18,
+    "bonus": 12,
+    "catch": 0.55,
+    "win": "Smoke over {capital}; the president takes the blame.",
+    "caught": "A camera caught you holding the matches."
+   }
+  ]
+ },
+ {
+  "title": "Union Trouble",
+  "text": "The dock workers are unhappy. Unhappy is useful.",
+  "options": [
+   {
+    "risk": "Safe",
+    "label": "Host town halls for workers",
+    "damage": 5,
+    "bonus": 4,
+    "catch": 0.08,
+    "win": "Workers start quoting you instead of {president}.",
+    "caught": "The hall double-booked you with a bingo night."
+   },
+   {
+    "risk": "Bold",
+    "label": "Fund a one-day strike",
+    "damage": 10,
+    "bonus": 7,
+    "catch": 0.3,
+    "win": "Ports freeze and the government scrambles.",
+    "caught": "Your funding shows up in a public audit."
+   },
+   {
+    "risk": "Reckless",
+    "label": "Bribe union bosses into a general strike",
+    "damage": 18,
+    "bonus": 12,
+    "catch": 0.55,
+    "win": "The whole country stops for a week.",
+    "caught": "A union boss was wearing a wire."
+   }
+  ]
+ },
+ {
+  "title": "Media Blitz",
+  "text": "Whoever owns the headline owns the week.",
+  "options": [
+   {
+    "risk": "Safe",
+    "label": "Write op-eds under a pen name",
+    "damage": 5,
+    "bonus": 4,
+    "catch": 0.08,
+    "win": "Your columns become required reading.",
+    "caught": "An editor recognises your favourite phrase."
+   },
+   {
+    "risk": "Bold",
+    "label": "Buy a struggling tabloid",
+    "damage": 10,
+    "bonus": 7,
+    "catch": 0.3,
+    "win": "The front page is now yours every morning.",
+    "caught": "Voters learn who owns the paper."
+   },
+   {
+    "risk": "Reckless",
+    "label": "Release a doctored video of the president",
+    "damage": 18,
+    "bonus": 12,
+    "catch": 0.55,
+    "win": "The clip spreads before anyone checks it.",
+    "caught": "Experts spot the fake and trace it to you."
+   }
+  ]
+ },
+ {
+  "title": "Leaked Secrets",
+  "text": "Every government has a drawer it does not want opened.",
+  "options": [
+   {
+    "risk": "Safe",
+    "label": "File public-records requests",
+    "damage": 5,
+    "bonus": 4,
+    "catch": 0.08,
+    "win": "You dig up real, awkward spending.",
+    "caught": "The ministry buries you in blank pages."
+   },
+   {
+    "risk": "Bold",
+    "label": "Pay a junior aide for gossip",
+    "damage": 10,
+    "bonus": 7,
+    "catch": 0.3,
+    "win": "Juicy details embarrass the cabinet.",
+    "caught": "The aide confesses everything."
+   },
+   {
+    "risk": "Reckless",
+    "label": "Break into the president’s email",
+    "damage": 18,
+    "bonus": 12,
+    "catch": 0.55,
+    "win": "A week of jaw-dropping headlines.",
+    "caught": "Cyber police knock at dawn."
+   }
+  ]
+ },
+ {
+  "title": "Foreign Meddling",
+  "text": "Other nations have opinions. Help them share.",
+  "options": [
+   {
+    "risk": "Safe",
+    "label": "Petition a friendly embassy",
+    "damage": 5,
+    "bonus": 4,
+    "catch": 0.08,
+    "win": "An ambassador publicly raises concerns.",
+    "caught": "The embassy forwards your letter to the palace."
+   },
+   {
+    "risk": "Bold",
+    "label": "Feed a rival nation embarrassing quotes",
+    "damage": 10,
+    "bonus": 7,
+    "catch": 0.3,
+    "win": "Foreign TV mocks {president} nightly.",
+    "caught": "You are branded a foreign mouthpiece."
+   },
+   {
+    "risk": "Reckless",
+    "label": "Provoke a diplomatic incident",
+    "damage": 18,
+    "bonus": 12,
+    "catch": 0.55,
+    "win": "A summit collapses and {president} looks helpless.",
+    "caught": "The plot is exposed on live TV."
+   }
+  ]
+ },
+ {
+  "title": "Lights Out",
+  "text": "Nothing sours a mood like the dark.",
+  "options": [
+   {
+    "risk": "Safe",
+    "label": "Plan a traffic-jam protest about power bills",
+    "damage": 5,
+    "bonus": 4,
+    "catch": 0.08,
+    "win": "Commuters blame the government, not you.",
+    "caught": "Your own car runs out of petrol."
+   },
+   {
+    "risk": "Bold",
+    "label": "Organise a flash mob that jams the metro",
+    "damage": 10,
+    "bonus": 7,
+    "catch": 0.3,
+    "win": "The morning rush becomes a referendum.",
+    "caught": "The dance moves were on camera, with your face."
+   },
+   {
+    "risk": "Reckless",
+    "label": "Trip the capital’s power grid",
+    "damage": 18,
+    "bonus": 12,
+    "catch": 0.55,
+    "win": "{capital} goes dark and the palace looks helpless.",
+    "caught": "An engineer remembers your visit."
+   }
+  ]
+ },
+ {
+  "title": "Skeleton in the Closet",
+  "text": "Everyone has a past. Some are funnier than others.",
+  "options": [
+   {
+    "risk": "Safe",
+    "label": "Dig up the president’s school records",
+    "damage": 5,
+    "bonus": 4,
+    "catch": 0.08,
+    "win": "Turns out they failed economics. Twice.",
+    "caught": "The records are yours, filed by mistake."
+   },
+   {
+    "risk": "Bold",
+    "label": "Hire an actor as a secret relative",
+    "damage": 10,
+    "bonus": 7,
+    "catch": 0.3,
+    "win": "The long-lost twin story runs for weeks.",
+    "caught": "The actor breaks character on a talk show."
+   },
+   {
+    "risk": "Reckless",
+    "label": "Plant fake evidence of corruption",
+    "damage": 18,
+    "bonus": 12,
+    "catch": 0.55,
+    "win": "An inquiry opens and ministers flee.",
+    "caught": "Forensics find your fingerprints."
+   }
+  ]
+ },
+ {
+  "title": "Market Panic",
+  "text": "Wallets vote before people do.",
+  "options": [
+   {
+    "risk": "Safe",
+    "label": "Organise a consumer boycott",
+    "damage": 5,
+    "bonus": 4,
+    "catch": 0.08,
+    "win": "Shops empty and ministers sweat.",
+    "caught": "The boycott is beaten by a half-price sale."
+   },
+   {
+    "risk": "Bold",
+    "label": "Spread bank-run rumours",
+    "damage": 10,
+    "bonus": 7,
+    "catch": 0.3,
+    "win": "Queues at the banks make the news.",
+    "caught": "The bank sues and the trail leads to you."
+   },
+   {
+    "risk": "Reckless",
+    "label": "Short the currency and leak a crash forecast",
+    "damage": 18,
+    "bonus": 12,
+    "catch": 0.55,
+    "win": "The currency wobbles hard.",
+    "caught": "Regulators freeze your account."
+   }
+  ]
+ },
+ {
+  "title": "Parliament Plot",
+  "text": "A government is only as strong as its backbenchers.",
+  "options": [
+   {
+    "risk": "Safe",
+    "label": "Lobby wavering MPs over tea",
+    "damage": 5,
+    "bonus": 4,
+    "catch": 0.08,
+    "win": "Three MPs start voting against the government.",
+    "caught": "The tea was recorded."
+   },
+   {
+    "risk": "Bold",
+    "label": "Court the opposition party",
+    "damage": 10,
+    "bonus": 7,
+    "catch": 0.3,
+    "win": "The opposition adopts you as their star.",
+    "caught": "They adopt your ideas and drop you."
+   },
+   {
+    "risk": "Reckless",
+    "label": "Bribe MPs for a no-confidence vote",
+    "damage": 18,
+    "bonus": 12,
+    "catch": 0.55,
+    "win": "The government survives by one vote, badly shaken.",
+    "caught": "An MP hands the envelope to police."
+   }
+  ]
+ },
+ {
+  "title": "Parade Crash",
+  "text": "National Day: cameras everywhere.",
+  "options": [
+   {
+    "risk": "Safe",
+    "label": "Hold a cheerful counter-rally",
+    "damage": 5,
+    "bonus": 4,
+    "catch": 0.08,
+    "win": "Your rally out-sings the official parade.",
+    "caught": "It rains on your rally only."
+   },
+   {
+    "risk": "Bold",
+    "label": "Heckle the National Day speech",
+    "damage": 10,
+    "bonus": 7,
+    "catch": 0.3,
+    "win": "The president loses their place, twice.",
+    "caught": "The crowd boos you instead."
+   },
+   {
+    "risk": "Reckless",
+    "label": "Pie the president on live TV",
+    "damage": 18,
+    "bonus": 12,
+    "catch": 0.55,
+    "win": "The pie replays for a month.",
+    "caught": "Security tackles you mid-throw."
+   }
+  ]
+ },
+ {
+  "title": "Final Push",
+  "text": "The election is close. Leave nothing in the drawer.",
+  "options": [
+   {
+    "risk": "Safe",
+    "label": "Walk a grassroots tour of every village",
+    "damage": 5,
+    "bonus": 4,
+    "catch": 0.08,
+    "win": "Villagers feel they know you again.",
+    "caught": "A goose chases you off camera. Then on camera."
+   },
+   {
+    "risk": "Bold",
+    "label": "Get a celebrity to endorse you",
+    "damage": 10,
+    "bonus": 7,
+    "catch": 0.3,
+    "win": "A pop star wears your badge on stage.",
+    "caught": "The celebrity forgets your name."
+   },
+   {
+    "risk": "Reckless",
+    "label": "Ambush the debate with a secret dossier",
+    "damage": 18,
+    "bonus": 12,
+    "catch": 0.55,
+    "win": "{president} has no answer. Game on.",
+    "caught": "The dossier is exposed as forged."
+   }
+  ]
+ }
+]

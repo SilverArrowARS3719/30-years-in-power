@@ -1,0 +1,20 @@
+## 11
+P;Postal Drones;Parcels could fly to villages.;A licensed drone post;t-5 e+4 m+2 s+2;No rules, fly anywhere;e+4 b-3 m-2 s-2;Bicycles are fine;s+0
+P;Second University;One campus is bursting.;Open a technical university;t-14 e+6 m+4 s+3;Expand the first one;t-6 e+2 s+2;Raise entry scores;m-5 s-2
+C;Stadium Roof Collapse;No one hurt, but it was close.;Audit every public building;t-7 b+4 s+4;Repair the roof;t-3 s+0;Blame heavy clouds;m-6 s-4
+## 12
+P;Credit Unions;Workers want to lend to each other.;Support and regulate them;t-3 b+3 m+3 s+3;Protect the big banks;e+1 m-4 s-2;No opinion;s-1
+P;Harbour Festival;A boat parade for all communities.;Fund it;t-5 m+6 b+3 s+2;Sponsors only;m+2;Too noisy;m-3 s-1
+C;Seed Disease;A blight is hitting our farm towers.;Quarantine and fund research;t-7 b+3 s+4;Spray and hope;t-3 m-1 s+0;Hide it to protect exports;e-3 p-8 m-4 s-5
+## 13
+P;Ferry to the Future;Electric ships for every route?;Convert the fleet;t-12 e+3 p+4 m+2 s+3;Convert a few;t-4 s+1;Diesel forever;p-4 s-2
+P;Poets’ Laureate;Writers want recognition.;Name a national poet;t-1 m+4 b+1 s+2;A poem about yourself;m-4 s-2;No poets;m-2
+C;Quake Drill Failure;A drill showed nobody knows what to do.;Train every block;t-6 b+4 m+1 s+4;Print leaflets;t-1 s+1;Cancel drills;b-4 s-4
+## 14
+P;Start-Up District;Old warehouses could host founders.;Cheap leases and mentors;t-7 e+6 m+3 s+3;Sell to one developer;t+14 e+2 m-4 s-2;Leave them empty;e-1 s-1
+P;Family Court;Divorces drag on for years.;A gentle, fast family court;t-5 b+3 m+4 s+3;Higher fees;t+3 m-4 s-2;Leave it;s-1
+C;Lift Failures;Old lifts keep trapping residents.;Replace them all;t-10 m+6 s+4;Fix the worst;t-4 m+2 s+1;Stairs are healthy;m-8 s-5
+## 15
+P;Silk Sea Route;{superpower} offers to fund our port links.;Accept with limits;e+6 t+8 p+10 b-2 s+2;Accept everything;e+9 t+20 p+18 b-7 r-10 s-3;Decline;p-8 b+2 s+2
+P;Sign Language;Deaf citizens want recognition.;Make it official and teach it;t-3 m+5 b+3 s+4;Interpreters on TV only;m+2 s+2;Not needed;m-6 s-4
+C;Food Delivery Crash Wave;Riders are dying in traffic.;Safe speeds and fair deadlines;t-4 m+4 s+4;Fine the riders;t+3 m-5 s-3;Ignore it;m-7 s-4

@@ -1,0 +1,16 @@
+## 16
+P;Spare Parts Treaty;Friends want shared supply lines.;Join;a+8 e+3 s+3;Join and hoard;a-8 t+6 s-2;Stay out;e-1
+P;Capital Makeover;{capital} looks tired.;Renew parks and streets;t-10 m+6 e+2 s+3;Gild the palace;t-14 m-8 s-6;Leave it;m-2 s-1
+C;Seaport Spy Cranes;New cranes have hidden transmitters.;Replace them;t-9 d+3 b+3 s+4;Keep them, they work;d-5 b-3 s-3;Return them with a loud speech;p-12 m+3 s+0
+## 17
+P;Retirement Age Fight;Unions and firms disagree.;Flexible retirement;e+3 m+4 b+2 s+3;Side with firms;e+3 m-6 s-1;Side with unions;m+4 t-12 s+0
+P;Fresh Food Markets;Supermarkets crowd out farmers.;Weekend farmer markets;t-2 m+5 b+2 s+2;Tax the supermarkets;t+6 e-2 s+0;Not our business;m-2
+C;Chemical Plant Fire;Black smoke over a port town.;Evacuate and monitor health;t-8 m+3 b+2 s+5;Fight fire only;t-4 s+0;Say smoke is harmless;m-10 b-4 s-7
+## 18
+P;Cable Car Network;Cheap transit over crowded streets.;Build two lines;t-10 e+3 m+5 s+3;Tourist line only;t-4 e+2 s+1;No;s+0
+P;National Service Choice;Let youths choose care work instead of drills.;Allow both;d-1 m+5 b+3 s+4;Drills only;d+2 m-3 s-1;Scrap service;d-8 m+3 s-2
+C;Airline Grounding;Our national planes fail safety checks.;Ground and fix them;t-10 e-2 b+2 s+5;Fix while flying;m-6 b-4 s-6;Bribe the inspector;t-5 m-9 b-5 s-10
+## 19
+P;Old Alliance Renewal;Our pact with {ally} expires.;Renew with fair terms;a+14 d+4 s+4;Demand more;a-10 t+8 s-1;Let it lapse;a-18 d-6 s-3
+P;Street Sports Courts;Under every flyover, a court?;Build them;t-4 m+6 b+2 s+2;Parking instead;t+4 m-4 s-1;Nothing;s+0
+C;Bond Panic;Investors dump our bonds overnight.;Open books and cut waste;t+8 b+3 m-3 s+4;Buy our own bonds with printed cash;e-7 b-4 s-5;Blame {superpower};p-15 m+1 s-3

@@ -1,0 +1,36 @@
+{
+  "name": "30-years-in-power",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node --test src/lib/*.test.ts",
+    "world": "node scripts/generate-world.ts",
+    "check": "node scripts/check-content.ts",
+    "content": "node scripts/build-content.ts",
+    "docs": "node scripts/docs.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^3.9.0",
+    "framer-motion": "^15.0.2",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-icons": "^5.7.0",
+    "simplex-noise": "^4.0.3",
+    "three": "^0.187.0",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3"
+  }
+}

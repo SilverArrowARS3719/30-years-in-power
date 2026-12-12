@@ -1,0 +1,136 @@
+## 16
+P;Great Power Club;The big nations invite you to their table.;Join and speak for small states;p+14 a+8 m+5 s+5;Join and copy them;p+16 a-10 e+4 s+1;Stay outside;p-6 s-1
+P;Skyport;A spaceport on an artificial island.;Build with partners;t-24 e+10 a+8 p+8 s+3;Build alone;t-44 e+11 s-1;No rockets here;e-2
+C;Global Recession;Markets everywhere are collapsing.;Protect jobs and keep trading;t-22 e-3 m+2 b+4 s+6;Raise tariffs;e-7 a-12 m-3 s-3;Cut all spending;t+16 e-9 m-10 s-5
+P;Jobs Guarantee;Work for anyone who wants it?;Guarantee for the young;t-13 m+7 e+3 s+4;For everyone;t-30 m+9 e+2 s-1;No guarantees;m-5 s-2
+P;Reserve Currency Dream;Could others save in our money?;Build trust slowly;e+6 b+4 p+6 s+4;Force partners to use it;e+2 a-14 p-10 s-4;Forget it;s+0
+C;Army Food Scandal;Soldiers got rotten rations.;Sack suppliers and apologise;b+2 d+2 m+2 s+4;Order them to eat it;d-8 m-4 s-4;Blame the cook;d-3 s-2
+P;Peacekeeping Force;Lead your own mission?;Lead with partners;t-14 d+4 p+10 a+10 s+4;Go alone;t-24 d+2 p-4 s-2;Not our war;s+0 a-3
+P;Longevity Science;Fund research on ageing?;Fund it openly;t-12 e+6 p+4 s+3;Secret lab for leaders;t-9 m-9 b-4 s-6;Let nature work;s+0
+C;Rival Naval Drill;{rival} fires missiles near our waters.;Protest with allies beside you;a+8 r-8 m+2 b+2 s+5;Fire back;r-30 m+2 b-6 p-8 e-4 s-4;Say nothing;m-6 b-3 s-4
+P;Mega Housing Island;Room for thousands more homes.;Build with parks;t-24 m+8 e+5 s+4;Cram in towers;t-14 m+1 e+4 s+1;No new land;m-4 s-2
+P;Global Scholarship;Invite the world’s poor students.;A national scholarship;t-8 p+8 a+10 n+6 s+3;Only for allies’ elites;t-4 a+4 s+1;Teach our own;s+0
+C;Mega Data Theft;A {superpower} firm hoovered up our data.;Sue and legislate;p-8 b+4 m+4 s+4;Accept compensation quietly;t+10 m-3 s-2;Thank them for the interest;m-9 b-3 s-7
+P;Citizen Assembly on Climate;Hard trade-offs ahead.;Hold it and follow through;b+4 m+5 p+4 s+4;Hold it and shelve it;m-4 s-2;Skip;s+0
+P;Sovereign AI;Our own national AI model?;Build it safely with friends;t-16 e+9 d+4 a+6 s+4;Rent from {superpower};t-6 e+5 p+8 b-2 s+1;Ask {pet} instead;m+3 e-3 s-3
+C;Factory Ship Disaster;A cannery ship sank with workers aboard.;Rescue and reform sea labour;t-9 m+4 p+3 s+5;Pay families quietly;t-6 s-2;Deny they were ours;m-10 p-8 s-8
+P;Festival of Nations;Host all 175 nations.;Open invitation;t-14 p+10 a+10 m+6 e+3 s+4;Friends only;t-8 a+6 r-8 m+3 s+1;Too expensive;s+0
+P;Superannuated Fleet Sale;Sell old patrol boats?;Donate to {neighbor};n+14 a+4 s+3;Sell to the highest bidder;t+12 r+6 a-6 s-1;Keep them rusting;d+1 t-3
+C;Dockworker Lockout;Port owners locked out workers.;Force talks;t-3 e+1 m+3 b+2 s+4;Side with owners;e+2 m-7 b-4 s-3;Side with no one;e-6 s-2
+P;Parliament Seats;Add seats for the growing population?;An independent boundary body;b+5 m+2 s+4;Draw them to suit yourself;b-7 m-8 p-8 s-9;Leave as is;s+0
+P;Art of the Deal;{superpower} wants a secret pact.;Publish any pact before signing;b+3 m+4 p-4 s+4;Sign it secretly;p+18 d+6 m-4 b-4 s-4;Refuse all talks;p-10 s-1
+C;Grid Cyber War;Two giants are fighting and we are in the crossfire.;Harden systems and stay calm;t-12 b+5 d+3 s+5;Pick the winner’s side;a+8 r-14 s+0;Do nothing;e-6 b-5 s-5
+P;Ocean City;A floating district?;A small floating prototype;t-12 e+4 p+4 m+3 s+3;A floating megacity;t-40 e+7 m+2 s-2;Land is better;s+0
+P;Universal Broadcast Debate;Should leaders debate monthly on TV?;Yes;b+4 m+5 s+4;Only you speak;m-6 b-4 s-6;No TV politics;m-2
+C;Plague of Locusts Next Door;{neighbor}’s harvest is being eaten.;Send spray planes and grain;t-8 n+16 b+2 s+4;Stockpile and wait;t-3 n-3 s+0;Ban their food imports;n-12 m-2 s-3
+P;Ambassador for the Young;A young voice abroad?;Appoint one by open contest;m+5 p+3 s+3;Appoint your niece;m-7 b-2 s-6;No;s+0
+P;Green Finance Centre;Money wants to go green.;Strict standards;e+7 t+6 p+6 s+4;Loose labels;e+8 t+10 p-10 s-3;Ignore the trend;e-3 s-2
+C;Hotel Spy Ring;Hidden cameras found where leaders stay.;Sweep, arrest and tell guests;t-5 b+3 p+4 s+4;Keep the footage yourself;d+2 b-5 p-10 s-7;Sweep quietly;b+1 s+1
+P;Coast Guard Law;Rules for using force at sea.;Clear, restrained rules;b+3 p+5 r+4 s+4;Shoot first;d+3 r-20 p-10 s-4;No rules;b-3 s-2
+P;Mother Tongue Media;Community radio stations?;License them;t-2 m+4 b+3 s+2;One national voice;b-2 m-3 s-2;Charge huge fees;t+3 m-4 s-3
+C;Cargo Fire Mid-Ocean;Our biggest ship is ablaze.;Accept help from any flag;e-2 a+4 r+8 m+2 s+4;Refuse {rival}’s help;e-5 r-8 m-2 s-2;Let insurance handle it;e-3 m-6 s-5
+P;Anniversary Amnesty;Pardon minor offenders?;Careful, reviewed pardons;m+4 b+2 s+2;Pardon your donors;m-9 b-6 p-6 s-9;No pardons;s+0
+P;World Health Lab;Host a disease watch centre.;Host it;t-9 p+10 a+8 b+3 s+4;Fund abroad instead;t-4 p+4 s+1;Too risky;p-4 s-1
+C;Luxury Jet Gift;{superpower} offers you a private jet.;Refuse politely;m+4 b+2 p-3 s+5;Give it to the air ambulance;p+4 m+5 s+4;Keep it;m-10 b-4 p+6 s-8
+## 17
+P;Super-Port Profits;The port is printing money.;Invest in the people;t+20 m+6 e+3 s+4;Cut all taxes;t-6 e+6 m+5 b-3 s+0;Build monuments;t-12 m-7 s-5
+P;Pacific Cable Grid;Sell clean power across the sea.;Lay the cable;t-22 e+9 n+12 p+4 s+4;Sell batteries instead;t-8 e+4 s+2;Keep power home;n-6 s+0
+C;Superstorm;The largest storm on record approaches.;Full shelters and drills;t-14 b+6 m+5 s+6;Shelters in the capital only;t-6 m-6 s-4;Hold the parade anyway;m-15 b-8 s-12
+P;Space Law;Who owns the asteroids?;Champion shared rules;p+6 a+10 s+4;Claim one;e+3 p-12 a-6 s-3;Leave it to giants;s-1
+P;Defence Budget Debate;How much is enough?;Steady and capable;t-10 d+8 b+2 s+3;Double it;t-30 d+22 m-6 r-12 s-1;Halve it;t+18 d-16 m+2 b-3 s-3
+C;Sovereign Fund Loss;Markets ate a fifth of the fund.;Explain and hold steady;b+2 m-1 s+4;Panic sell;t-20 e-3 s-4;Hide the figures;b-4 m-7 p-6 s-8
+P;Organic Megacity Plan;{capital} is bursting.;A second green city;t-28 e+9 m+7 s+4;Squeeze more in;e+3 m-6 s-2;Limit who may live there;m-9 b-5 s-6
+P;Aid to Former Rival;{rival} is struggling.;Offer help with no strings;t-10 r+28 p+6 s+5;Offer help for territory;r-16 p-10 s-4;Celebrate their trouble;r-12 m+2 s-3
+C;Riot at a Football Match;Fans fought in the streets.;Charge offenders and meet clubs;t-3 b+3 s+3;Ban all football;m-9 b-2 s-5;Send tanks;b-4 m-7 p-8 s-7
+P;Robot Tax;Automation is hollowing out jobs.;Tax and fund retraining;t+8 e-1 m+5 s+4;No tax;e+5 m-6 b-3 s-1;Smash the robots;e-9 m-2 s-6
+P;Sport Diplomacy;Invite {rival} to a friendly match.;Play and host them warmly;r+18 m+4 s+4;Play to humiliate;r-6 m+3 s+0;Cancel;r-10 s-2
+C;Treaty Betrayal;{ally} signed a secret deal with {rival}.;Talk frankly and renegotiate;a-4 r+6 b+2 s+4;Break the alliance;a-30 m+2 d-4 s-2;Leak their secrets;a-25 p-10 s-5
+P;Free Metro;Make all transit free?;Free off-peak;t-7 m+6 e+2 s+3;Free always;t-18 m+9 s+0;Raise fares;t+8 m-7 s-3
+P;Nuclear Medicine;A reactor for hospital isotopes.;Build with inspectors;t-9 e+4 p+5 m+3 s+4;Build with no inspectors;t-6 e+4 p-18 n-10 s-6;Import them;t-3 s+1
+C;Currency Counterfeit State;A foreign power forges our notes.;Prove it at the world assembly;p+6 b+3 r-12 s+5;Forge theirs;r-25 p-14 b-4 s-7;Say nothing;e-5 s-3
+P;Art District Protest;Artists mock your government in a mural.;Protect the mural;m+6 b+3 p+4 s+4;Paint over it;m-4 s-3;Jail the painters;m-12 b-6 p-10 s-10
+P;Regional Police Pact;Criminals hop borders.;Share data with safeguards;a+8 n+8 b+4 s+4;Share everything;a+10 b+4 m-4 s+0;Refuse;n-6 b-2 s-2
+C;Deep-Sea Accident;Our research sub is stuck.;Ask every nation for help;t-6 p+4 a+4 r+8 m+4 s+5;Rescue alone;t-8 m-3 s-2;Keep it secret;m-10 b-4 s-8
+P;Elder Housing;Seniors live alone.;Shared courtyards near families;t-12 m+7 b+3 s+4;More towers;t-9 m+1 s+1;Not the state’s job;m-7 s-4
+P;Trade Court Ruling;We lost a trade dispute.;Comply and adjust;t-7 p+8 a+5 s+3;Ignore the ruling;t+4 p-16 e-3 s-4;Leave the court;a-14 p-10 s-5
+C;Blackout Saboteur;An ex-employee cut the lines.;Prosecute and secure sites;t-6 b+4 s+3;Blame your election rival;b-6 m-7 s-8;Hush it up;b-2 s-3
+P;Moon Sample;Our probe could bring back rock.;Fund the mission;t-18 e+5 p+8 m+8 s+3;Join {ally}’s;t-7 a+12 m+4 s+3;Rocks are rocks;m-3 s-1
+P;Press Freedom Index;We dropped in the world ranking.;Reform media laws;b+3 m+4 p+10 s+5;Question the ranking;p-6 s-3;Expel foreign press;p-18 m-6 b-4 s-8
+C;Famine Abroad;Millions are starving far away.;Lead the relief effort;t-16 p+16 a+10 m+3 s+6;Send a little;t-4 p+2 s+1;Export food to the highest bidder;t+14 p-18 m-6 s-7
+P;Shipping Tax;Ships pay to pass our straits.;Modest safety fee;t+14 p-2 s+2;Heavy toll;t+32 p-14 a-10 r-8 s-4;Free passage;p+10 a+6 s+3
+P;Culture Fund for Children;Every child sees a show a year.;Fund it;t-4 m+5 b+2 s+2;Only city schools;t-2 m+0 s+0;No frills;m-2
+C;Army Accident;A training exercise went wrong.;Full inquiry and family support;t-5 d+2 b+2 m+2 s+4;Classify it;m-5 d-3 s-4;Blame the recruit;d-8 m-7 s-6
+P;Voting Online;Vote by phone?;Test slowly with paper backup;t-5 b+3 e+2 s+3;Switch at once;e+3 b-6 s-4;Paper only;b+2 s+1
+P;Friendship Bridge II;Link to a second neighbour.;Build it;t-24 e+8 n+18 m+3 s+3;Ferry instead;t-7 n+7 e+2 s+2;Islands should be islands;n-8 s-1
+C;Protest at the Summit;Activists disrupt your big speech.;Invite one to speak;m+6 b+3 p+6 s+5;Remove them gently;s+0;Arrest their families;m-14 b-7 p-14 s-12
+P;Tech Giant HQ;{superpower}’s biggest firm wants to move here.;Welcome with fair rules;e+10 t+14 p+4 s+4;Exempt them from laws;e+12 t+10 b-7 m-6 s-4;No giants;e-3 p-4 s-2
+P;Lifelong Voting Rights;Citizens abroad want a vote.;Grant it;b+3 m+3 s+3;Only the rich ones;m-7 b-4 s-7;Refuse;m-2 s-1
+C;Dam of Debt;A neighbour cannot pay and offers an island.;Refuse the island, restructure;n+14 p+8 s+5;Take the island;t-4 n-20 p-10 m+3 s-3;Take two islands;n-35 p-18 a-12 s-7
+## 18
+P;Sixth-Term Promise;What should the history books say?;Nobody was left behind;t-14 m+9 b+3 s+5;We were the richest;e+8 m+2 s+2;We were the most feared;d+10 n-14 p-10 s-4
+P;Global Tax on Billionaires;A proposal circles the world.;Champion it;t+12 p+6 m+6 e-1 s+4;Stay silent;s+0;Shelter billionaires;t+18 m-8 p-10 s-5
+C;Asteroid Warning;A small rock may hit the sea nearby.;Plan evacuation and fund deflection;t-10 b+4 p+6 s+5;Wait for better data;b-2 m-3 s-2;Sell tickets to watch;t+5 m-7 s-7
+P;Desalinate for the World;Export water by tanker.;Fair-price exports;t+14 n+10 a+6 s+4;Charge droughts extra;t+28 n-16 p-12 m-3 s-5;Home use only;n-4
+P;Citizens’ Defence;Civil defence shelters?;Shelters under every block;t-14 d+6 b+5 m+2 s+4;Shelter for the cabinet;t-4 m-9 s-8;No bunkers;s+0
+C;Ally Under Attack;{ally} has been invaded.;Send aid and sanction the attacker;t-12 a+16 p+4 r-10 s+5;Send troops;t-24 d-10 a+25 m-5 s+2;Stay out;a-22 m-1 s-4
+P;Healthy Nation Plan;Cut lifestyle disease.;Parks, food labels, free sport;t-9 m+7 e+3 s+4;Ban fast food;m-7 e-2 s-3;Personal choice;s-1
+P;Minerals Partnership;{neighbor} has rare minerals.;Fair joint venture;t-10 e+8 n+14 s+4;Exploit them cheaply;t+16 e+9 n-22 p-8 s-5;Stay away;n-2
+C;Stock Exchange Fraud;A star company faked everything.;Prosecute and tighten audits;b+3 m+3 e-2 p+4 s+4;Bail them out;t-18 m-6 s-4;Delist quietly;s-2 b-2
+P;Ambassador to the Stars;A crewed launch is possible.;Train two citizens openly;t-16 m+10 e+4 p+8 s+4;Fly yourself;t-18 m-5 b-4 s-4;Not yet;s+0
+P;Minimum Income for Artists;Keep culture alive.;A modest grant scheme;t-4 m+4 p+3 s+2;Grants for flattering work;m-5 b-2 s-5;None;m-2
+C;Mass Cyber Scam;Thousands of seniors lost savings.;Refund part and hunt the gang;t-9 m+5 b+2 s+4;Warning posters;m-3 s-1;Blame the victims;m-11 s-8
+P;Land Lease to Giants;{superpower} wants a 99-year zone.;Refuse the sovereignty clause;p-4 m+5 b+3 s+4;Lease it all;t+34 p+18 m-9 b-5 r-12 s-6;Short commercial lease;t+10 p+6 e+3 s+2
+P;Seed Vault;Protect the world’s crops.;Build it;t-7 p+9 a+7 b+2 s+4;Charge for storage;t+5 p+2 s+1;Seeds are tiny;s-1
+C;Mutiny Rumour;Unpaid bonuses anger the navy.;Pay what was promised;t-8 d+4 b+4 s+4;Punish complainers;d-10 b-5 s-5;Ignore it;d-6 b-7 s-4
+P;Weekend Parliament;Let workers attend sittings.;Evening sessions and streams;b+3 m+4 s+3;Close the gallery;b-3 m-5 s-4;No change;s+0
+P;Luxury Cruise Terminal;Big ships want in.;With emission limits;t-8 e+5 s+2;No limits;t+10 e+7 m-4 s-1;Say no;e-2 m+1
+C;Election Law Loophole;Your party found a way to dodge spending caps.;Close the loophole;b+4 m+3 s+5;Use it once;t+6 b-4 m-4 s-5;Use it forever;t+16 b-8 m-8 p-8 s-9
+P;Regional Vaccine Pact;Buy together, pay less.;Lead the pact;t-6 a+12 n+8 b+3 s+4;Buy alone;t-9 s+0;Skip vaccines;m-10 b-6 s-10
+P;Automated Port;Cranes without crews.;Automate with retraining;t-13 e+9 m-2 s+4;Automate and fire;e+11 m-10 b-5 s-3;Keep crews only;e-3 m+2 s+0
+C;Rival Spy Defector;An officer from {rival} asks for asylum.;Grant it quietly;r-8 d+6 p+4 s+4;Trade them back;r+14 p-12 m-4 s-4;Parade them on TV;r-24 p-6 m+2 s-3
+P;Sunset Clauses;Old laws clutter the books.;Review every ten years;b+4 e+4 s+3;Scrap all at once;e+3 b-7 s-4;Keep everything;e-2 s-1
+P;Night Safety;Women ask for safer streets.;Lighting, patrols and courts;t-6 m+7 b+4 s+4;A curfew for women;m-14 b-6 p-12 s-12;Advise staying in;m-9 s-7
+C;Cable Landing Bribe;A minister took money for a cable contract.;Cancel and prosecute;t-4 b+3 m+4 s+5;Keep the contract;e+3 m-6 b-4 s-6;Take over the bribe;t+8 b-8 m-9 s-11
+P;Museum Return;A nation asks for artefacts we hold.;Return them with ceremony;p+6 a+6 m+1 s+4;Lend them back;p+1 s+0;Refuse;p-8 s-3
+P;Pet Welfare Law;Animal cruelty cases rise.;Strong protections;t-2 m+6 s+3;Fines only;m+2 s+1;Exempt VIP pets like {pet};m-6 s-5
+C;Harbour Mine;An old war mine floats in.;Clear the area and defuse;t-4 d+2 m+2 s+4;Blow it up fast near ships;e-3 m-3 s-3;Poke it;m-7 b-2 s-6
+P;Digital Currency;A national e-money?;Private and secure;t-8 e+5 b+3 s+3;Tracked to every purchase;e+4 b+1 m-8 p-4 s-4;Cash only;e-2
+P;World Expo Bid;Show off the nation.;Bid with a climate theme;t-20 e+7 p+14 m+7 s+4;Bid with a you theme;t-22 m-6 p-4 s-5;No expo;s+0
+C;Nurses’ Burnout Walkout;Wards are empty.;Hire, pay and fix rotas;t-12 m+5 b+3 s+5;Freeze their licences;m-12 b-6 s-9;Cash bonus only;t-6 m+1 s+1
+P;Economic Corridor;Link five nations by sea lanes.;Lead the corridor;t-18 e+10 a+10 n+10 s+4;Join someone else’s;t-6 e+4 p+6 s+2;Go alone;e-3 a-5 s-2
+P;Commemorative Coin;A coin for eighteen years.;Honour ordinary workers;t-1 m+4 s+2;Your face in gold;t-6 m-5 s-4;{pet}’s face;t-1 m+5 s+1
+C;Final Appeal Scandal;A judge says you pressured them.;Invite an independent inquiry;b+4 m+2 p+4 s+4;Deny it loudly;m-5 b-3 s-4;Remove the judge;m-11 b-9 p-14 s-12
+## 19
+P;Superpower Dreams;Experts say {country} could lead the world.;Lead by example;t-10 p+10 a+10 b+4 s+5;Lead by money;t-20 e+8 a+6 s+3;Lead by force;d+10 p-18 a-14 s-4
+P;Fusion Breakthrough;Our lab achieved net power.;Share it with safeguards;p+18 a+16 e+6 s+6;Patent and sell dearly;t+36 e+10 p-8 a-6 s+1;Weaponise it;d+14 p-30 m-6 s-8
+C;Energy War;Fuel nations squeeze everyone.;Supply friends from our plants;t-8 a+14 e+3 b+3 s+5;Profit from the crisis;t+24 p-14 a-10 s-3;Ration and hide;e-4 m-5 s-3
+P;Territory Offer;A sparse island nation proposes union.;Hold fair referendums;t-12 b+3 p+4 m+4 s+4;Buy their leaders;t-18 p-14 b-4 s-7;Decline kindly;s+1
+P;Grand Fleet;Admirals dream big.;A defensive fleet;t-18 d+14 b+2 s+2;A global strike fleet;t-40 d+28 r-20 p-14 m-6 s-3;Keep coastal boats;d-3 s+0
+C;Separatist Village;A district wants to leave.;Listen and give local powers;t-7 b+6 m+3 s+5;Cut their water;b-8 m-9 p-12 s-10;Laugh at them;b-4 m-4 s-4
+P;Genetic Medicine;Cures that edit genes.;Regulate and fund access;t-12 m+8 e+6 s+4;Rich patients first;e+7 t+10 m-8 s-3;Ban it;e-3 m-3 s-3
+P;World Bank Seat;A permanent seat is offered.;Use it for poorer nations;a+14 p+6 s+5;Use it for yourself;t+14 e+4 a-8 s-1;Decline;p-10 s-3
+C;Satellite Collision;Our satellite hit {superpower}’s.;Share data and settle;t-7 p+6 s+4;Demand they pay;p-12 m+2 s-1;Deny owning it;p-16 m-3 s-6
+P;Open Borders Zone;Free movement with friends?;Phase it in;e+8 a+14 n+10 b-2 s+3;All at once;e+10 n+14 b-9 m-7 s-4;Tighten borders;a-10 e-3 m+2 s-1
+P;National Wellbeing Index;Measure more than money.;Publish and budget by it;t-4 m+7 b+3 s+4;Publish only;m+2 s+1;Only money matters;m-4 s-2
+C;Megatsunami Drill Panic;A test alert said REAL.;Apologise and fix the system;m+0 b+2 s+3;Fire a junior clerk;m-2 s-1;Say it was a popularity test;m-10 b-4 s-7
+P;Peace Island;Host permanent talks between giants.;Build the campus;t-14 p+18 a+8 b+3 s+5;Charge the giants;t+10 p-4 s+1;Stay out of it;p-4 s-1
+P;Gold Standard;Back the currency with gold?;A mixed reserve;t-8 b+6 s+3;Full gold;t-26 e-7 b+3 s-3;No reserves;t+14 b-9 s-5
+C;Ambassador Poisoned;Our envoy fell ill after dinner abroad.;Investigate with allies;a+4 b+3 p+3 s+4;Accuse {rival} at once;r-22 m+2 s-2;Downplay it;m-6 s-4
+P;Lifelong Learning City;Turn {capital} into a campus.;Invest;t-16 e+9 m+6 s+4;A slogan and posters;t-2 m-1 s-1;No;s+0
+P;Army of Volunteers Abroad;Send teachers and engineers to the world.;A national corps;t-9 p+12 a+12 n+8 m+3 s+4;Send soldiers instead;d+3 p-6 n-8 s-2;Keep them home;s+0
+C;Housing Fraud Ring;Flats sold twice to families.;Compensate and jail;t-10 b+3 m+5 s+4;Sort it in court someday;m-7 s-4;Protect the developer;m-12 b-6 s-10
+P;Ocean Farming Empire;Farm the high seas.;Within treaty limits;t-12 e+7 b+4 s+3;Fish every ocean bare;t+18 e+8 a-12 p-12 s-5;Stay inshore;s+0
+P;Universal Basic Services;Free transit, water, data.;Phase in carefully;t-18 m+10 b+4 e+2 s+4;Everything free now;t-40 m+12 e-5 s-3;No freebies;m-4 s-1
+C;Rogue General;A general moved troops without orders.;Arrest under law and reform;b+5 d-2 m+3 s+5;Promote them to keep peace;d+4 b-10 s-7;Flee the capital;m-14 b-9 s-10
+P;Cyber Command;A digital army?;Defensive command with oversight;t-12 d+12 b+4 s+4;Attack other grids;d+14 r-22 p-16 s-5;Antivirus is enough;d-4 b-3 s-2
+P;Palace for the People;A vast new hall.;A public concert and sports dome;t-18 m+9 e+3 s+3;Your private palace;t-25 m-14 b-4 s-10;Save the money;t+6 s+1
+C;Currency Flight;The rich are moving money out.;Calm reforms and fair rules;b+3 e+1 s+4;Freeze their accounts;e-8 p-10 b-3 s-4;Beg them to stay with tax gifts;t-14 m-6 s-2
+P;Lunar Base;A share of a moon outpost.;Join the coalition;t-18 e+6 p+12 a+10 m+6 s+4;Claim the moon;p-22 a-12 m+3 s-5;Earth first;s+1
+P;Law of Robots;Should machines have duties?;Clear human responsibility;b+4 p+6 e+3 s+4;Give robots votes;m-9 b-7 s-7;No law;b-4 s-2
+C;Festival Gas Scare;Panic over a smell at a concert.;Calm exit and honest report;t-2 m+2 b+2 s+3;Lock the gates;m-9 b-3 s-8;Blame a rival’s fans;b-5 m-4 s-5
+P;Great Reef Project;Regrow reefs across the region.;Lead it;t-12 n+14 a+10 m+4 p+6 s+4;Only our reefs;t-4 m+2 s+1;Fish are fine;m-3 p-4 s-3
+P;Annex Talk;Hawks urge taking a weak neighbour.;Reject war, offer partnership;n+18 p+8 m+1 s+5;Threaten them;n-24 p-10 d+2 s-4;Draw up plans openly;n-35 p-18 b-4 s-7
+C;Wildfire Island Park;Flames in the national park.;Fire teams from all allies;t-7 a+4 m+3 s+4;Let it burn;m-8 p-4 s-5;Blame campers on TV;m-3 s-2
+P;Sovereign Cancer Cure Trial;A promising treatment.;Run a proper trial;t-10 e+5 p+6 m+4 s+4;Sell it before testing;t+22 p-18 m-9 s-9;Wait for others;s+0
+P;Honour the Founders;Who built this country?;A day for the workers;m+7 b+4 s+4;A day for you;m-8 s-5;No time for that;m-3 s-1
+C;Pre-Poll Banking Glitch;Salaries vanished for a day.;Restore, compensate, explain;t-6 m+2 b+2 s+4;Blame hackers without proof;b-3 m-4 s-4;Say check again tomorrow;m-8 s-5
